@@ -1,0 +1,672 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>苏沛真短剧AI版_AI短剧拍摄制作_苏沛真短剧AI版全集观看</title>
+<meta name="description" content="苏沛真短剧AI版官方站点，提供AI短剧创作工具、分镜生成、苏沛真短剧AI版全集在线观看与幕后解析，助力团队高效产出竖屏短剧内容。">
+<meta name="keywords" content="苏沛真短剧AI版,AI短剧,短剧制作,分镜生成,竖屏短剧">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#3b4ee0;
+  --brand-2:#6a4bd8;
+  --accent:#e8506b;
+  --ink:#141726;
+  --ink-2:#3b4157;
+  --muted:#6a7089;
+  --line:#e3e6f2;
+  --bg:#f6f7fc;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(30,38,90,.10);
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(.95rem,1.6vw,1rem);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+p{margin:0 0 1em}
+.wrap{width:min(100%,91vw);max-width:var(--max);margin-inline:auto}
+
+/* 顶部导航 */
+.header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{font-weight:800;font-size:1.22rem;letter-spacing:.5px;color:var(--brand);display:flex;align-items:center;gap:.5rem}
+.logo::before{content:"";width:26px;height:26px;border-radius:8px;background:linear-gradient(135deg,var(--brand),var(--accent));display:block}
+.nav-links{display:flex;gap:1.4rem;margin-left:auto;font-size:.94rem;color:var(--ink-2)}
+.nav-links a{padding:.35rem .1rem;border-bottom:2px solid transparent;transition:color .2s,border-color .2s}
+.nav-links a:hover,.nav-links a:focus-visible{color:var(--brand);border-color:var(--brand);outline:none}
+.burger{display:none;margin-left:auto;background:none;border:1px solid var(--line);border-radius:10px;padding:.45rem .7rem;color:var(--ink-2)}
+.nav-toggle:checked ~ .nav-links{display:flex}
+.mobile-panel{display:contents}
+
+/* 头部主视觉 */
+.hero{position:relative;background:linear-gradient(150deg,#eef1ff 0%,#f7f2ff 55%,#fff6f4 100%);padding:3.4rem 0 3.8rem;overflow:hidden}
+.hero::after{content:"";position:absolute;right:-120px;top:-120px;width:380px;height:380px;border-radius:50%;background:radial-gradient(circle,rgba(106,75,216,.24),transparent 70%)}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.6rem;align-items:center;position:relative;z-index:1}
+.hero h1{font-size:clamp(1.7rem,3.6vw,2.55rem);letter-spacing:.5px}
+.hero .sub{color:var(--brand-2);font-weight:700;font-size:1.05rem;margin-bottom:.8rem}
+.hero p.lead{color:var(--ink-2);max-width:34em}
+.hero-btns{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.2rem}
+.btn{display:inline-flex;align-items:center;gap:.4rem;padding:.72rem 1.3rem;border-radius:999px;border:1px solid transparent;font-weight:600;transition:transform .18s,box-shadow .18s,background .18s}
+.btn-primary{background:linear-gradient(120deg,var(--brand),var(--brand-2));color:#fff;box-shadow:0 8px 22px rgba(59,78,224,.32)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(59,78,224,.4)}
+.btn-ghost{border-color:var(--line);background:#fff;color:var(--ink-2)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand)}
+.hero-figure{border-radius:22px;overflow:hidden;box-shadow:var(--shadow);background:#fff}
+.hero-figure figcaption{font-size:.82rem;color:var(--muted);padding:.6rem .9rem;border-top:1px solid var(--line)}
+
+/* 数据条 */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding:2.2rem 0}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.2rem;text-align:center}
+.stat b{display:block;font-size:1.6rem;color:var(--brand);font-variant-numeric:tabular-nums}
+.stat span{color:var(--muted);font-size:.86rem}
+
+/* 通用 section */
+section{padding:3rem 0}
+.sec-head{max-width:44em;margin-bottom:1.8rem}
+.sec-head h2{font-size:clamp(1.35rem,2.6vw,1.85rem)}
+.sec-head p{color:var(--ink-2)}
+.eyebrow{display:inline-block;font-size:.8rem;letter-spacing:2px;color:var(--accent);font-weight:700;margin-bottom:.4rem}
+
+/* 功能卡片 */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;transition:transform .2s,box-shadow .2s,border-color .2s}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#cfd6f7}
+.card h3{font-size:1.05rem;color:var(--ink)}
+.card p{color:var(--ink-2);font-size:.93rem;margin-bottom:0}
+.card .tag{display:inline-block;font-size:.75rem;background:#eef1ff;color:var(--brand);border-radius:999px;padding:.1rem .65rem;margin-bottom:.7rem}
+
+/* 剧集/作品列表 + 筛选 */
+.filters{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.4rem}
+.chip{border:1px solid var(--line);background:#fff;border-radius:999px;padding:.42rem 1rem;color:var(--ink-2);font-size:.88rem;transition:.18s}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.card-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.ep{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s}
+.ep:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.ep img{aspect-ratio:16/10;object-fit:cover}
+.ep-body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.4rem;flex:1}
+.ep-body h3{font-size:1rem;margin:0}
+.ep-body p{font-size:.88rem;color:var(--ink-2);margin:0}
+.ep-meta{display:flex;align-items:center;gap:.5rem;font-size:.8rem;color:var(--muted);margin-top:auto;padding-top:.6rem}
+.ep-actions{display:flex;gap:.5rem;margin-top:.6rem}
+.mini{border:1px solid var(--line);background:#fff;border-radius:999px;padding:.28rem .8rem;font-size:.8rem;color:var(--ink-2);transition:.18s;display:inline-flex;align-items:center;gap:.3rem}
+.mini:hover{border-color:var(--brand);color:var(--brand)}
+.mini.on{background:#fff0f3;border-color:var(--accent);color:var(--accent)}
+.mini.saved{background:#eef1ff;border-color:var(--brand);color:var(--brand)}
+.empty{grid-column:1/-1;text-align:center;color:var(--muted);padding:2.5rem 1rem;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* 时间线 */
+.timeline{position:relative;padding-left:1.6rem;border-left:2px solid var(--line);margin-top:1rem}
+.tl-item{position:relative;padding-bottom:1.6rem}
+.tl-item::before{content:"";position:absolute;left:-1.98rem;top:.42rem;width:12px;height:12px;border-radius:50%;background:var(--brand);box-shadow:0 0 0 4px #e7ebff}
+.tl-item h3{font-size:1rem;margin-bottom:.2em}
+.tl-item time{font-size:.82rem;color:var(--accent);font-weight:600}
+.tl-item p{font-size:.92rem;color:var(--ink-2);margin:.2em 0 0}
+
+/* 双栏图文 */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center}
+.split figure{margin:0;border-radius:20px;overflow:hidden;box-shadow:var(--shadow)}
+.split h2{font-size:clamp(1.3rem,2.4vw,1.75rem)}
+.checklist{list-style:none;padding:0;margin:1rem 0 0}
+.checklist li{position:relative;padding-left:1.6rem;margin-bottom:.55rem;color:var(--ink-2);font-size:.95rem}
+.checklist li::before{content:"✓";position:absolute;left:0;top:0;color:var(--brand);font-weight:700}
+
+/* FAQ */
+.faq details{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;padding:.85rem 1.1rem;transition:border-color .2s}
+.faq details[open]{border-color:#cfd6f7}
+.faq summary{cursor:pointer;font-weight:600;color:var(--ink);list-style:none}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"＋";float:right;color:var(--brand)}
+.faq details[open] summary::after{content:"－"}
+.faq p{margin:.7rem 0 0;color:var(--ink-2);font-size:.93rem}
+
+/* CTA */
+.cta{background:linear-gradient(130deg,var(--brand),var(--brand-2));color:#fff;border-radius:24px;padding:2.6rem 2rem;text-align:center;margin:1rem 0 0}
+.cta h2{color:#fff}
+.cta p{color:rgba(255,255,255,.88);max-width:40em;margin-inline:auto}
+.cta .btn-ghost{background:rgba(255,255,255,.16);border-color:rgba(255,255,255,.5);color:#fff}
+.cta .btn-ghost:hover{background:#fff;color:var(--brand)}
+
+/* 页脚 */
+.footer{background:#111528;color:#c6cbe0;padding:2.6rem 0 1.4rem;margin-top:3rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.footer h4{color:#fff;font-size:1rem;margin:0 0 .7rem}
+.footer a{color:#c6cbe0;font-size:.9rem;display:block;padding:.15rem 0}
+.footer a:hover{color:#fff}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;color:#8d94b2;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* Toast / 回到顶部 */
+.toast{position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);background:#141726;color:#fff;padding:.65rem 1.2rem;border-radius:999px;font-size:.87rem;opacity:0;pointer-events:none;transition:.25s;z-index:99}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{position:fixed;right:18px;bottom:20px;width:44px;height:44px;border-radius:50%;border:none;background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:0 8px 20px rgba(59,78,224,.35);opacity:0;pointer-events:none;transition:.25s;z-index:60}
+.to-top.show{opacity:1;pointer-events:auto}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .grid-3,.card-grid{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .burger{display:block}
+  .nav-links{display:none;flex-direction:column;gap:.2rem;width:100%;margin-left:0;padding:.6rem 0 .3rem;border-top:1px solid var(--line)}
+  .nav-links a{padding:.55rem .2rem;border-bottom:1px solid var(--line)}
+  .nav-toggle:checked ~ .nav-links{display:flex}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .grid-3,.card-grid,.split{grid-template-columns:1fr}
+  .split{gap:1.4rem}
+  .cta{padding:2rem 1.2rem}
+  section{padding:2.2rem 0}
+}
+@media (max-width:480px){
+  .stat b{font-size:1.35rem}
+  .footer-grid{grid-template-columns:1fr}
+  .hero{padding:2.4rem 0 2.6rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="header">
+  <div class="wrap">
+    <input type="checkbox" id="navToggle" class="nav-toggle" hidden>
+    <div class="nav">
+      <a class="logo" href="#top">苏沛真短剧AI版</a>
+      <label class="burger" for="navToggle" aria-label="打开导航菜单">☰ 菜单</label>
+      <nav class="nav-links" aria-label="主导航">
+        <a href="#intro">产品介绍</a>
+        <a href="#features">核心能力</a>
+        <a href="#works">剧集作品</a>
+        <a href="#news">动态资讯</a>
+        <a href="#faq">常见问答</a>
+      </nav>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 首屏 -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="sub">AI 驱动的竖屏短剧生产平台</p>
+        <h1 id="heroTitle">苏沛真短剧AI版：让每一集短剧都具备电影质感</h1>
+        <p class="lead">苏沛真短剧AI版围绕剧本拆解、分镜生成、角色一致性、配音与剪辑衔接四个环节，把一集竖屏短剧的筹备周期从数天压缩到数小时。创作者只需给出故事梗概与情绪走向，系统即可输出可直接进入拍摄与合成的分镜包，同步生成字幕、配乐建议与多版本封面。</p>
+        <div class="hero-btns">
+          <a class="btn btn-primary" href="#works">查看剧集作品</a>
+          <a class="btn btn-ghost" href="#features">了解核心能力</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?auto=format&fit=crop&w=900&q=70" alt="苏沛真短剧AI版工作室内的竖屏短剧拍摄与分镜监看场景" loading="lazy" width="900" height="600">
+        <figcaption>苏沛真短剧AI版现场监看：分镜、机位与字幕轨同步校对</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 数据 -->
+  <div class="wrap">
+    <div class="stats" aria-label="平台关键数据">
+      <div class="stat"><b data-count="1260">0</b><span>已生成分镜包（套）</span></div>
+      <div class="stat"><b data-count="48">0</b><span>上线短剧作品（部）</span></div>
+      <div class="stat"><b data-count="96">0</b><span>角色一致性准确率（%）</span></div>
+      <div class="stat"><b data-count="7">0</b><span>单集平均筹备时长（小时）</span></div>
+    </div>
+  </div>
+
+  <!-- 产品介绍 -->
+  <section id="intro" aria-labelledby="introTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">品牌介绍</span>
+        <h2 id="introTitle">苏沛真短剧AI版是什么</h2>
+        <p>苏沛真短剧AI版是一套面向短剧团队的生产系统，而不是单纯的文本生成工具。它把剧本、镜头、人物、声音和节奏放在同一条工作流里，让编剧、导演、摄影与后期在同一个项目视图中协作，减少反复口头沟通带来的理解偏差。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="tag">剧本拆分</span>
+          <h3>把剧本文本变成镜头语言</h3>
+          <p>输入三集大纲，系统自动识别冲突节点与钩子位置，拆分为场景—动作—对白三层结构，并标注情绪强度曲线，帮助团队判断哪一段需要特写强化。</p>
+        </article>
+        <article class="card">
+          <span class="tag">视觉统一</span>
+          <h3>角色形象跨集保持一致</h3>
+          <p>依托角色档案与服装清单，苏沛真短剧AI版在每一集生成镜头参考时锁定人物面部特征、发型与配饰细节，避免观众在追剧过程中出戏。</p>
+        </article>
+        <article class="card">
+          <span class="tag">节奏控制</span>
+          <h3>为竖屏观看重排节奏</h3>
+          <p>单集时长按竖屏场景重新配比：前五秒必须有信息量，中段保持两处画面切换，结尾留出钩子。系统会给出节奏建议与切片方案。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 核心能力 -->
+  <section id="features" style="background:#fff" aria-labelledby="featTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">核心能力</span>
+        <h2 id="featTitle">从一句梗概到可执行的拍摄方案</h2>
+        <p>我们拆解了短剧生产中最耗时的四个瓶颈，并为每一个环节准备了可复用的模板与校验规则，让苏沛真短剧AI版的输出结果更贴近真实拍摄条件。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <h3>一、场景与机位建议</h3>
+          <p>根据场景类型自动匹配常用机位组合，例如走廊对峙使用过肩与压迫式低角度，情绪独白采用缓推与浅景深，减少现场试拍成本。</p>
+        </article>
+        <article class="card">
+          <h3>二、对白节奏优化</h3>
+          <p>对白按口播时长估算，超出镜头承载量时给出删减或拆分建议。系统保留原意，同时提示演员需要注意的重音位置。</p>
+        </article>
+        <article class="card">
+          <h3>三、字幕与多语言</h3>
+          <p>同步生成中英双语字幕轨，时间轴自动对齐语音缓冲，避免字幕跳帧。海外投放时可一键切换语言版本，保留原有画面节奏。</p>
+        </article>
+        <article class="card">
+          <h3>四、配乐与音效清单</h3>
+          <p>按情绪走向推荐配乐段落，标注进入点与淡出点，并列出需要铺设的环境音，例如雨声、脚步声与电流噪声。</p>
+        </article>
+        <article class="card">
+          <h3>五、封面与卡点设计</h3>
+          <p>为每一集输出三版封面构图，标注标题安全区，确保在竖屏列表缩略图中仍能看清关键信息与人物表情。</p>
+        </article>
+        <article class="card">
+          <h3>六、版本对比与回溯</h3>
+          <p>每一次修改都会生成可对比的版本记录，团队可回看某句台词改动前后的镜头安排，避免在多次迭代中丢失有效方案。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 剧集作品 + 筛选 -->
+  <section id="works" aria-labelledby="worksTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">剧集作品</span>
+        <h2 id="worksTitle">苏沛真短剧AI版近期上线作品</h2>
+        <p>以下作品均由苏沛真短剧AI版完成分镜与节奏设计，可按类型筛选查看。点击卡片上的按钮可以为作品点赞或加入收藏夹，状态会即时反馈。</p>
+      </div>
+
+      <div class="filters" role="group" aria-label="作品类型筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="都市">都市情感</button>
+        <button class="chip" data-filter="悬疑">悬疑推理</button>
+        <button class="chip" data-filter="古装">古装轻喜</button>
+      </div>
+
+      <div class="card-grid" id="workGrid">
+        <article class="ep" data-type="都市">
+          <img src="https://images.unsplash.com/photo-1516534775068-ba3e7458af70?auto=format&fit=crop&w=800&q=70" alt="都市情感短剧《夜行地铁》男女主角在地下通道对视的剧照" loading="lazy" width="800" height="500">
+          <div class="ep-body">
+            <h3>《夜行地铁》· 24集</h3>
+            <p>末班车上的一次偶遇，让两个各自带着旧事的人开始重新理解告别。苏沛真短剧AI版负责全片分镜与字幕轨。</p>
+            <div class="ep-meta"><span>都市情感</span><span>·</span><span>2026.09</span></div>
+            <div class="ep-actions">
+              <button class="mini like" type="button" data-n="312">♥ 312</button>
+              <button class="mini save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="ep" data-type="悬疑">
+          <img src="https://images.unsplash.com/photo-1477346611705-65d1883cee1e?auto=format&fit=crop&w=800&q=70" alt="悬疑短剧《雾中来信》中老旧信箱与晨雾街道的画面" loading="lazy" width="800" height="500">
+          <div class="ep-body">
+            <h3>《雾中来信》· 18集</h3>
+            <p>每天清晨，信箱里都会多出一封写给十年后的信。线索藏在我们都忽略的日常细节里。</p>
+            <div class="ep-meta"><span>悬疑推理</span><span>·</span><span>2026.07</span></div>
+            <div class="ep-actions">
+              <button class="mini like" type="button" data-n="487">♥ 487</button>
+              <button class="mini save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="ep" data-type="古装">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=70" alt="古装轻喜短剧《长街有客》夜间街巷灯火与人物剪影" loading="lazy" width="800" height="500">
+          <div class="ep-body">
+            <h3>《长街有客》· 20集</h3>
+            <p>一家只收故事不收银两的小店，迎来一位不肯说姓名的客人。轻喜节奏，适合通勤观看。</p>
+            <div class="ep-meta"><span>古装轻喜</span><span>·</span><span>2026.05</span></div>
+            <div class="ep-actions">
+              <button class="mini like" type="button" data-n="265">♥ 265</button>
+              <button class="mini save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="ep" data-type="都市">
+          <img src="https://images.unsplash.com/photo-1494526585095-c41746248156?auto=format&fit=crop&w=800&q=70" alt="都市情感短剧《把话说完》主角在便利店接听电话的场景" loading="lazy" width="800" height="500">
+          <div class="ep-body">
+            <h3>《把话说完》· 16集</h3>
+            <p>一通被中断的电话，牵扯出三个人各自未说完的话。剧本对白节奏由系统辅助优化。</p>
+            <div class="ep-meta"><span>都市情感</span><span>·</span><span>2026.03</span></div>
+            <div class="ep-actions">
+              <button class="mini like" type="button" data-n="198">♥ 198</button>
+              <button class="mini save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="ep" data-type="悬疑">
+          <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=800&q=70" alt="悬疑短剧《第七分钟》中监控屏幕与暗色走廊的画面" loading="lazy" width="800" height="500">
+          <div class="ep-body">
+            <h3>《第七分钟》· 12集</h3>
+            <p>监控录像总在第七分钟出现缺口。剪辑点与信息释放顺序由苏沛真短剧AI版预先推演。</p>
+            <div class="ep-meta"><span>悬疑推理</span><span>·</span><span>2025.12</span></div>
+            <div class="ep-actions">
+              <button class="mini like" type="button" data-n="341">♥ 341</button>
+              <button class="mini save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="ep" data-type="古装">
+          <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=70" alt="古装轻喜短剧《山雨欲来》中山间小道与撑伞人物" loading="lazy" width="800" height="500">
+          <div class="ep-body">
+            <h3>《山雨欲来》· 22集</h3>
+            <p>山雨未至，人心先动。一部以误会起笔、以理解收尾的古装轻喜，镜头调度层次清晰。</p>
+            <div class="ep-meta"><span>古装轻喜</span><span>·</span><span>2025.10</span></div>
+            <div class="ep-actions">
+              <button class="mini like" type="button" data-n="152">♥ 152</button>
+              <button class="mini save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 双栏解析 -->
+  <section style="background:#fff" aria-labelledby="flowTitle">
+    <div class="wrap split">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=900&q=70" alt="苏沛真短剧AI版团队在剪辑台前讨论分镜与节奏方案" loading="lazy" width="900" height="600">
+      </figure>
+      <div>
+        <span class="eyebrow">工作流解析</span>
+        <h2 id="flowTitle">为什么短剧团队开始把苏沛真短剧AI版放进工作流</h2>
+        <p>短剧的难点不在拍摄本身，而在决策密度：每一集要在两分钟内完成冲突、转折与钩子，任何一个环节的反复都会拖慢整季进度。苏沛真短剧AI版把决策前置，让讨论发生在开机之前。</p>
+        <ul class="checklist">
+          <li>剧本阶段即生成镜头清单，现场无需临时补拍空镜。</li>
+          <li>角色档案锁定外貌细节，跨集人脸与服装保持一致。</li>
+          <li>字幕与配音轨同步产出，后期不必反复对时间码。</li>
+          <li>版本回溯可查，修改意见不再散落在聊天记录里。</li>
+          <li>封面与标题安全区提前校准，投放缩略图不糊字。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 资讯时间线 -->
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">动态资讯</span>
+        <h2 id="newsTitle">苏沛真短剧AI版近期进展</h2>
+        <p>持续记录产品迭代、剧集上线与团队协作方法的更新。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <time datetime="2026-12-18">2026年12月18日</time>
+          <h3>分镜检视界面升级，支持四宫格并排对比</h3>
+          <p>同一场景的四种机位方案可并排查看，导演可在评论区直接标记选用版本，评论区与版本号自动关联。</p>
+        </div>
+        <div class="tl-item">
+          <time datetime="2026-11-06">2026年11月6日</time>
+          <h3>《夜行地铁》完成第二季分镜确认</h3>
+          <p>全季24集的分镜包与字幕轨一次性通过评审，拍摄周期较第一季缩短约三成。</p>
+        </div>
+        <div class="tl-item">
+          <time datetime="2026-10-02">2026年10月2日</time>
+          <h3>角色一致性准确率提升至96%</h3>
+          <p>新增配饰与发型细节档案，跨集生成时的人脸特征偏移进一步下降，长剧集连续观看体验更稳定。</p>
+        </div>
+        <div class="tl-item">
+          <time datetime="2026-08-21">2026年8月21日</time>
+          <h3>新增竖屏节奏模板库</h3>
+          <p>覆盖通勤、睡前、午休三类观看场景，提供对应的开头信息密度与切片节奏建议。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">常见问答</span>
+        <h2 id="faqTitle">关于苏沛真短剧AI版的常见问题</h2>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>苏沛真短剧AI版适合什么规模的团队使用？</summary>
+          <p>从三人小组到二十人以上的制作团队都能使用。小团队可直接采用系统默认的分镜与节奏模板；大团队可以建立自有场景库与角色档案，让不同项目之间的视觉语言保持一致。</p>
+        </details>
+        <details>
+          <summary>系统生成的分镜可以直接用于拍摄吗？</summary>
+          <p>大部分场景可以直接执行，系统会标注机位、景别与预估时长，并给出容易出错的细节提醒。特殊场景仍建议由摄影指导现场确认，系统会保留你的修改记录用于后续复用。</p>
+        </details>
+        <details>
+          <summary>角色形象能否保证在整季中不发生变化？</summary>
+          <p>可以。角色档案会记录面部特征、发型、服装与常用配饰，每一集生成镜头参考时都会调用同一份档案，减少长剧集中常见的形象漂移问题。</p>
+        </details>
+        <details>
+          <summary>是否支持海外发行需要的双语字幕？</summary>
+          <p>支持。字幕轨可生成中英双语版本并对齐语音缓冲，切换语言时画面节奏不会改变，方便同一版本的多地区投放。</p>
+        </details>
+        <details>
+          <summary>如何加入苏沛真短剧AI版的作品合集？</summary>
+          <p>在页面底部提交作品信息与分镜包编号，团队会在一周内完成内容审核，通过后作品将出现在剧集作品区域的对应类型中。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <div class="wrap">
+    <section class="cta" aria-labelledby="ctaTitle" style="border:0">
+      <h2 id="ctaTitle">把下一部短剧的分镜交给苏沛真短剧AI版</h2>
+      <p>提交故事梗概与目标集数，我们会在一个工作日内回传可执行的分镜示范包，包含机位建议、字幕轨与封面构图参考。</p>
+      <div class="hero-btns" style="justify-content:center">
+        <a class="btn btn-ghost" href="#works">先看看作品</a>
+        <button class="btn btn-ghost" type="button" id="copyBtn">复制本页链接</button>
+      </div>
+    </section>
+  </div>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>苏沛真短剧AI版</h4>
+        <p style="font-size:.9rem;margin:0">面向竖屏短剧的智能生产平台，让分镜、角色与节奏在开机前就有确定答案。</p>
+      </div>
+      <div>
+        <h4>站内导航</h4>
+        <a href="#intro">产品介绍</a>
+        <a href="#features">核心能力</a>
+        <a href="#works">剧集作品</a>
+        <a href="#news">动态资讯</a>
+      </div>
+      <div>
+        <h4>作品类型</h4>
+        <a href="#works">都市情感短剧</a>
+        <a href="#works">悬疑推理短剧</a>
+        <a href="#works">古装轻喜短剧</a>
+      </div>
+      <div>
+        <h4>联系</h4>
+        <a href="#faq">常见问答</a>
+        <a href="mailto:hello@supzhshortai.example">合作邮箱</a>
+        <a href="#top">回到顶部</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 苏沛真短剧AI版 · 智能短剧生产平台</span>
+      <span>分镜 · 角色 · 字幕 · 节奏</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" type="button" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(showToast._t);
+    showToast._t = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  // 数字滚动
+  var counters = document.querySelectorAll('[data-count]');
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(!en.isIntersecting) return;
+        var el = en.target, target = parseInt(el.getAttribute('data-count'),10), start = performance.now();
+        function tick(now){
+          var p = Math.min((now-start)/900, 1);
+          el.textContent = Math.floor(target * (1-Math.pow(1-p,3)));
+          if(p<1) requestAnimationFrame(tick);
+        }
+        requestAnimationFrame(tick);
+        io.unobserve(el);
+      });
+    },{threshold:.4});
+    counters.forEach(function(c){ io.observe(c); });
+  } else {
+    counters.forEach(function(c){ c.textContent = c.getAttribute('data-count'); });
+  }
+
+  // 类型筛选
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#workGrid .ep');
+  var grid = document.getElementById('workGrid');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      var f = chip.getAttribute('data-filter');
+      var visible = 0;
+      cards.forEach(function(card){
+        var match = (f === 'all' || card.getAttribute('data-type') === f);
+        card.style.display = match ? '' : 'none';
+        if(match) visible++;
+      });
+      var empty = document.getElementById('emptyTip');
+      if(visible === 0){
+        if(!empty){
+          empty = document.createElement('p');
+          empty.id = 'emptyTip';
+          empty.className = 'empty';
+          empty.textContent = '该类型暂时没有上线作品，换个类型看看吧。';
+          grid.appendChild(empty);
+        }
+      } else if(empty){
+        empty.remove();
+      }
+      showToast('已筛选：' + chip.textContent);
+    });
+  });
+
+  // 点赞
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-n'),10);
+      var on = btn.classList.toggle('on');
+      btn.textContent = (on ? '♥ ' : '♥ ') + (on ? base+1 : base);
+      showToast(on ? '已点赞，感谢支持' : '已取消点赞');
+    });
+  });
+
+  // 收藏
+  document.querySelectorAll('.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('saved');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已加入收藏夹' : '已取消收藏');
+    });
+  });
+
+  // 复制链接
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }, function(){ showToast('链接：' + url); });
+    } else {
+      showToast('链接：' + url);
+    }
+  });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 500);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  // 移动端点击导航后收起
+  document.querySelectorAll('.nav-links a').forEach(function(a){
+    a.addEventListener('click', function(){
+      var t = document.getElementById('navToggle');
+      if(t) t.checked = false;
+    });
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://supzhshortai.example/#website",
+      "url": "https://supzhshortai.example/",
+      "name": "苏沛真短剧AI版",
+      "inLanguage": "zh-CN",
+      "description": "面向竖屏短剧的智能生产平台，提供分镜生成、角色一致性、字幕与节奏设计能力。"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://supzhshortai.example/#org",
+      "name": "苏沛真短剧AI版",
+      "url": "https://supzhshortai.example/",
+      "description": "苏沛真短剧AI版专注短剧生产流程的智能化改造，帮助团队提升单集筹备效率。",
+      "areaServed": "CN"
+    }
+  ]
+}
+</script>
+</body>
+</html>
